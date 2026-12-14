@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Admin panel | Advance Homoeopathic Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g9:#07211b;--g8:#0d3429;--g6:#1c6650;--amber:#c8862d;--amber2:#f0bd6a;--cream:#f8f4ea;--paper:#fffdf8;--ink:#15261f;--mut:#5d6e66;--line:#e6dfcd}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:600}
+.w{width:min(1160px,100% - 40px);margin:auto}
+svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.top{background:var(--g9);color:#cfe0d8;font-size:12.5px;padding:8px 0}.top .w{display:flex;justify-content:space-between;gap:12px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e1a24a;margin-right:7px}.dot.on{background:#4ddb94;box-shadow:0 0 0 4px #4ddb9433}
+header{position:sticky;top:0;z-index:9;background:#fffdf8ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:50% 50% 50% 8px;background:var(--g8);color:var(--amber2);display:grid;place-items:center;font:700 22px Fraunces,serif;flex:none}
+.brand b{display:block;font:600 17px/1.2 Fraunces,serif}.brand small{display:block;font-size:11px;color:var(--mut)}
+nav{display:flex;gap:28px;font-size:14px;font-weight:600}nav a:hover{color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:99px;font:700 14px Manrope,sans-serif;background:var(--g8);color:#fff;border:1px solid var(--g8);cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #07211b30}
+.btn.gold{background:var(--amber2);border-color:var(--amber2);color:var(--g9)}.btn.line{background:transparent;color:inherit;border-color:currentColor}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.hero{background:radial-gradient(circle at 85% 15%,#1c665088,transparent 45%),var(--g8);color:#fff;padding:76px 0 120px}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--amber2);border:1px solid #f0bd6a55;border-radius:99px;padding:6px 14px}
+h1{font-size:clamp(40px,6vw,72px);margin:22px 0;letter-spacing:-.02em}h1 em{color:var(--amber2);font-weight:500}
+.hero p{color:#cbded5;font-size:17px;max-width:520px}.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.rate{display:inline-flex;gap:10px;align-items:center;margin-top:30px;font-size:14px;color:#cbded5;flex-wrap:wrap}.rate b{font:600 30px Fraunces,serif;color:#fff}.rate span{color:var(--amber2);letter-spacing:2px}
+.ph{overflow:hidden;background:linear-gradient(140deg,#2a7a60,#0d3429);position:relative}.ph img{width:100%;height:100%;object-fit:cover}
+.ph.miss:after{content:"Advance Homoeopathic Store";position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#f0bd6a;font:600 20px Fraunces,serif}
+.arch{height:500px;border-radius:250px 250px 24px 24px;border:8px solid #ffffff14}
+.vis{position:relative}.float{position:absolute;left:-28px;bottom:36px;background:var(--paper);color:var(--ink);border-radius:16px;padding:14px 20px;box-shadow:0 18px 40px #0005;font-size:13px}.float b{display:block;font:600 17px Fraunces,serif}
+.find{margin-top:-58px;position:relative}.box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 32px;box-shadow:0 24px 60px #07211b1c}
+.box h2{font-size:24px}.row{display:flex;gap:10px;margin-top:16px}.row input{flex:1;min-width:0;font:15px Manrope,sans-serif;padding:14px 18px;border:1px solid var(--line);border-radius:99px;background:var(--cream)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center;font-size:12.5px;color:var(--mut)}.chips button{font:600 12.5px Manrope,sans-serif;color:var(--g8);background:none;border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer}
+section.s{padding:100px 0}.cream{background:var(--cream)}
+.head{max-width:620px;margin-bottom:48px}.head h2{font-size:clamp(30px,4.2vw,46px)}.head p{color:var(--mut);margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.25s}.card:hover{transform:translateY(-6px);border-color:var(--amber);box-shadow:0 20px 40px #07211b14}
+.ic{width:54px;height:54px;border-radius:14px;background:var(--g8);color:var(--amber2);display:grid;place-items:center;margin-bottom:20px}
+.card h3{font-size:21px;margin-bottom:8px}.card p{color:var(--mut);font-size:14.5px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.gal .ph{height:420px;border-radius:22px}
+.dark{background:var(--g9);color:#fff}.dark .head p{color:#b7cdc3}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}.step{border-top:1px solid #ffffff2e;padding-top:24px}.step:before{counter-increment:s;content:counter(s);font:500 52px Fraunces,serif;color:var(--amber2)}.step h3{margin:8px 0;font-size:21px}.step p{color:#b7cdc3;font-size:14.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.info{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px}
+.info dt{font-size:13px;font-weight:700;color:var(--amber);margin-top:18px}.info dd{font-size:15px}
+iframe{border:0;width:100%;height:100%;min-height:420px;border-radius:22px}
+.faq{max-width:780px}details{border-bottom:1px solid var(--line);padding:20px 0}summary{font:600 19px Fraunces,serif;cursor:pointer}details p{color:var(--mut);margin-top:10px}
+.cta{text-align:center;background:var(--g8);color:#fff;padding:90px 0}.cta h2{font-size:clamp(30px,4.5vw,48px)}.cta p{color:#cbded5;margin-top:12px}.cta .acts{justify-content:center}
+footer{background:var(--g9);color:#9db5aa;font-size:13px;padding:40px 0}footer b{color:#fff;font:600 18px Fraunces,serif}footer p{margin-top:10px;max-width:760px}
+.bar{display:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.js .reveal.in{opacity:1;transform:none}
+@media(max-width:860px){nav,.nav>.btn,.top .addr{display:none}.hero{padding:48px 0 100px}.hg,.two,.gal,.steps{grid-template-columns:1fr}.hg{gap:44px}.grid{grid-template-columns:1fr}.arch{height:380px}.float{left:12px;bottom:12px}.gal .ph{height:260px}.row{flex-direction:column}.box{padding:22px}section.s{padding:68px 0}
+.bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--g9);color:#fff;border-top:1px solid #ffffff22}.bar a{text-align:center;padding:15px 4px;font-weight:700;font-size:13.5px}.bar a+a{border-left:1px solid #ffffff22}.bar .p{background:var(--amber2);color:var(--g9)}body{padding-bottom:54px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
+.result{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.result[hidden]{display:none}.result p{flex-basis:100%;font-weight:700}.result .btn.line{color:var(--g8)}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.detail{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.detail small{display:block;color:var(--mut);font-size:12px}.detail b{font-size:15px}
+.field{width:100%;font:14px Manrope,sans-serif;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.twrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:16px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line)}.badge{padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}.ok{background:#dff1e4;color:#17663f}.low{background:#fbf0d9;color:#8a5b12}.out{background:#f9e2e2;color:#9b2c2c}
+@media(max-width:1100px){.nav>.btn{display:none}nav{gap:16px}}
+@media(max-width:860px){.nav{flex-wrap:wrap;height:auto;padding:10px 0;gap:6px}nav{display:flex;width:100%;overflow-x:auto;white-space:nowrap;font-size:13px}.details{grid-template-columns:1fr}html{scroll-padding-top:120px}th,td{padding:11px 8px;font-size:12.5px}}
+</style>
+<style>body{padding:30px 0 60px}h2{margin:34px 0 14px}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-size:13px;font-weight:700}td button{font:600 12px Manrope,sans-serif;border:1px solid var(--line);background:none;border-radius:99px;padding:5px 11px;cursor:pointer}@media(max-width:600px){.form{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main class="w">
+<p><a href="index.html">&larr; Back to website</a></p>
+<h1 style="margin:12px 0">Admin panel</h1>
+<p>Demo interface only. Nothing is saved.</p>
+<h2>Add medicine</h2>
+<div class="form"><input class="field" placeholder="Medicine name" aria-label="Medicine name"><input class="field" placeholder="Type" aria-label="Type"><select class="field" aria-label="Status"><option>In stock</option><option>Low stock</option><option>Out of stock</option></select><button type="button" class="btn">Add medicine</button></div>
+<h2>Stock list</h2>
+<div class="twrap"><table><thead><tr><th>Medicine</th><th>Type</th><th>Status</th><th>Actions</th></tr></thead><tbody><tr><td>Arnica Montana 30</td><td>Dilution</td><td><span class="badge ok">In stock</span></td><td><button type="button">Edit</button> <button type="button">Remove</button></td></tr><tr><td>Rhus Tox 200</td><td>Dilution</td><td><span class="badge ok">In stock</span></td><td><button type="button">Edit</button> <button type="button">Remove</button></td></tr><tr><td>Calendula Q</td><td>Mother tincture</td><td><span class="badge low">Low stock</span></td><td><button type="button">Edit</button> <button type="button">Remove</button></td></tr><tr><td>Nux Vomica 30</td><td>Dilution</td><td><span class="badge ok">In stock</span></td><td><button type="button">Edit</button> <button type="button">Remove</button></td></tr><tr><td>Berberis Vulgaris Q</td><td>Mother tincture</td><td><span class="badge out">Out of stock</span></td><td><button type="button">Edit</button> <button type="button">Remove</button></td></tr></tbody></table></div>
+<h2>Licence &amp; pharmacy details</h2>
+<div class="form"><label>Retail drug licence<input class="field" placeholder="DEMO-RET-0000"></label><label>Wholesale drug licence<input class="field" placeholder="DEMO-WHL-0000"></label><label>GSTIN<input class="field" placeholder="DEMO-GSTIN"></label><label>Registered pharmacist<input class="field" placeholder="Demo Pharmacist"></label></div>
+<p style="margin-top:20px"><button type="button" class="btn">Save changes</button></p>
+</main>
+</body>
+</html>
